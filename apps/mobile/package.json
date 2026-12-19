@@ -1,0 +1,46 @@
+{
+  "dependencies": {
+    "@config-plugins/react-native-webrtc": "13.0.0",
+    "@expo/metro-runtime": "~6.1.2",
+    "@expo/vector-icons": "~15.0.3",
+    "@livekit/react-native": "^3.2.0",
+    "@livekit/react-native-expo-plugin": "^1.2.0",
+    "@livekit/react-native-webrtc": "^150.2.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~54.0.0",
+    "expo-constants": "~18.0.0",
+    "expo-dev-client": "~6.0.0",
+    "expo-font": "~14.0.12",
+    "expo-linear-gradient": "~15.0.7",
+    "expo-linking": "~8.0.0",
+    "expo-router": "~6.0.0",
+    "expo-secure-store": "~15.0.7",
+    "expo-status-bar": "~3.0.0",
+    "livekit-client": "^2.26.3",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-web": "^0.21.0",
+    "socket.io-client": "^4.8.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "main": "expo-router/entry",
+  "name": "@shopon/mobile",
+  "private": true,
+  "scripts": {
+    "android": "expo start --android",
+    "android:dev": "expo run:android",
+    "ios": "expo start --ios",
+    "ios:dev": "expo run:ios",
+    "start": "expo start",
+    "typecheck": "tsc --noEmit",
+    "web": "expo start --web"
+  },
+  "version": "0.1.0"
+}

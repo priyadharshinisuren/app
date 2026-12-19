@@ -1,0 +1,27 @@
+{
+  "devDependencies": {
+    "react-dom": "19.1.0",
+    "socket.io-client": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "shopon",
+  "overrides": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "private": true,
+  "scripts": {
+    "db:down": "docker compose down",
+    "db:up": "docker compose up -d",
+    "dev:api": "npm --workspace @shopon/api run start:dev",
+    "dev:mobile": "npm --workspace @shopon/mobile run start",
+    "dev:web": "npm --workspace @shopon/mobile run web",
+    "smoke:socket": "node scripts/socket-smoke-test.mjs"
+  },
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ]
+}
