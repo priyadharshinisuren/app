@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopOn
 
 A live-shopping mobile app inspired by the live-auction + short-video shopping
@@ -551,3 +552,7 @@ Stubbed / TODO (marked in code):
 - The API is a modular monolith on purpose: modules have clear boundaries so
   they can be split into services later if scale demands it.
 - Never commit real `.env` files or secrets; only `.env.example` is tracked.
+=======
+# app
+a live-shopping app combining Whatnot-style live auctions with TikTok Shop-style short-video product feeds.
+>>>>>>> ba1b54e5170fc917a81aee8cd5ba259c413df8c7
